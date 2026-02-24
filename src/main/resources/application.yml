@@ -1,0 +1,25 @@
+server:
+  port: 18090
+
+ollama:
+  baseUrl: "http://127.0.0.1:11434"
+  model: "qwen2.5:7b"
+  timeoutSeconds: 120
+
+access:
+  # ALL：所有人可用
+  # WHITELIST：只允许白名单
+  # BLACKLIST：禁止黑名单
+  mode: "WHITELIST"
+
+  # IP 白名单/黑名单（写内网IP）
+  whitelist:
+    - "10.10.12.8"     # 王行长电脑
+  blacklist:
+    - "10.10.12.8"
+
+  # 基础认证（可选，建议开启）
+  basicAuth:
+    enabled: true
+    username: "excelai"
+    password: "ChangeMe_123"

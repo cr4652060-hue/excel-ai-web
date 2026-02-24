@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh">
+<head>
+    <meta charset="utf-8"/>
+    <title>Excel数据分析（内网）</title>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+<div class="wrap">
+    <h1>Excel数据分析</h1>
+    <p class="hint">上传 Excel → 自动生成分析报告（调用本地 Ollama）</p>
+
+    <div class="card">
+        <input id="file" type="file" accept=".xlsx,.xls"/>
+        <input id="sheet" placeholder="Sheet名称（可空）"/>
+        <input id="goal" placeholder="分析目标（如：网点指标异常分析）"/>
+        <button id="go">开始分析</button>
+    </div>
+
+    <pre id="out" class="out">等待上传…</pre>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
